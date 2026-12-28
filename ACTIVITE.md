@@ -129,7 +129,7 @@ Google peut demander une nouvelle vérification après le changement d'adresse.
 |---|---|---|
 | Accueil réécrit : métier, lieu, zone, contact dès les premières lignes | « charpentier Crest », « couvreur Crest » | Prêt |
 | Réparation et urgence | « fuite toiture Crest », « réparation toiture Livron » | Prêt |
-| Une page par métier principal | « réfection toiture Drôme », « zingueur Crest » | Prêt |
+| Une page par métier principal | « réfection toiture Drôme », « zingueur Crest » | Plus tard : pas assez de contenu pour l'instant |
 | Réalisations, une page par chantier | Travaux et commune du chantier | Plus tard |
 | Zone d'intervention | « charpentier » + nom de commune | Prêt pour une liste ; pages par commune plus tard |
 | Qui je suis et comment je travaille | Vérification de l'entreprise, nom « Canopée » | Prêt |

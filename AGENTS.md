@@ -40,6 +40,9 @@ CSP dans le même commit.
 
 ## Pièges
 
+- `role="list"` sur les listes sans puces est voulu : Safari avec VoiceOver ne
+  les annonce plus comme listes à cause de `list-style: none`.
+- Le visuel « Bienvenue ! » est décoratif, son `alt` reste vide.
 - Coordonnées, métiers et zone sont répétés dans `index.html` (texte visible,
   liens `tel:` / `mailto:`, balises meta et Open Graph, JSON-LD) et dans
   `mentions-legales.html`. Horaires, zone et délais d'urgence le sont aussi

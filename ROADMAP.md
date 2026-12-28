@@ -35,7 +35,7 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 
 ### Étape 2 — Enrichir le contenu
 - Réalisations en photos, dès les prochains chantiers
-- Une page par métier principal
+- Une page par métier principal, plus tard, quand il y aura assez de contenu (chantiers, photos)
 - Avis clients
 
 ### Étape 3 — Être trouvé localement
