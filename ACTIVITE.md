@@ -30,6 +30,7 @@ Une première entreprise individuelle « Canopée », aussi en charpente, a ét�
 - **Message principal** : rénovation de toiture et de charpente autour de Crest.
 - **Vocabulaire** : préférer rénovation, réfection, reprise. Garder « réparation » là où un client qui a une fuite le cherche (savoir-faire, questions fréquentes, description Google).
 - **Argument secondaire** : « du plan à la pose », un seul interlocuteur qui accompagne tout le projet et s'y adapte.
+- **Plus tard** : des projets plus ambitieux, avec conception complète, une fois Jonas bien installé sur le territoire. D'ici là, l'axe reste la rénovation et la réparation.
 - **Clients** : surtout des particuliers. Plus tard, peut-être des entreprises (location, assurance) et des collectivités autour de Crest.
 - **Intitulé** : « Charpente, couverture, zinguerie et aménagement bois », plus juste que « Entreprise structures bois ».
 
