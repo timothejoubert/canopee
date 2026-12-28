@@ -27,7 +27,8 @@ Une première entreprise individuelle « Canopée », aussi en charpente, a ét�
 
 ### Le positionnement
 
-- **Message principal** : réparation et rénovation de toiture autour de Crest.
+- **Message principal** : rénovation de toiture et de charpente autour de Crest.
+- **Vocabulaire** : préférer rénovation, réfection, reprise. Garder « réparation » là où un client qui a une fuite le cherche (savoir-faire, questions fréquentes, description Google).
 - **Argument secondaire** : « du plan à la pose », un seul interlocuteur qui accompagne tout le projet et s'y adapte.
 - **Clients** : surtout des particuliers. Plus tard, peut-être des entreprises (location, assurance) et des collectivités autour de Crest.
 - **Intitulé** : « Charpente, couverture, zinguerie et aménagement bois », plus juste que « Entreprise structures bois ».

@@ -177,17 +177,17 @@ dd {
 /* Hero */
 .hero {
     display: grid;
-    gap: var(--space-lg);
+    gap: var(--space-2xl);
     align-items: center;
     max-width: calc(var(--container) + 2 * var(--gutter));
     margin: 0 auto;
-    padding: var(--space-xl) var(--gutter);
+    padding: var(--space-section) var(--gutter);
     overflow: clip;
 }
 
 .hero__text {
     max-width: var(--measure);
-    margin-top: var(--space-lg);
+    margin-top: var(--space-title);
     font-size: var(--text-lg);
     line-height: 1.5;
 }
@@ -195,8 +195,8 @@ dd {
 .hero__actions {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-sm);
-    margin-top: var(--space-lg);
+    gap: var(--space-md);
+    margin-top: var(--space-xl);
 }
 
 .hero__visual {
@@ -205,29 +205,18 @@ dd {
 
 /* Urgency */
 .urgency {
-    padding: var(--space-xl) var(--gutter);
-    background: var(--color-green);
-    color: var(--color-bg);
+    max-width: calc(var(--measure) + 2 * var(--gutter));
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--gutter) 0;
+    color: var(--color-text-muted);
     text-align: center;
-}
-
-.urgency p {
-    max-width: var(--measure);
-    margin: var(--space-xs) auto 0;
     text-wrap: balance;
 }
 
-.urgency a {
-    font-weight: 700;
-}
-
-.urgency :focus-visible {
-    outline-color: currentColor;
-}
-
 .urgency__title {
-    font-size: var(--text-xl);
-    line-height: 1.2;
+    margin-bottom: var(--space-2xs);
+    font-size: var(--text-base);
+    color: var(--color-ink);
 }
 
 /* CSS-only parallax (scroll-driven animation): image scrolls slower than the page */
