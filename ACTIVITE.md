@@ -45,18 +45,19 @@ Une première entreprise individuelle « Canopée », aussi en charpente, a ét�
 | Non coché, à ne pas annoncer | Traitement du bois, isolation de toiture, études seules sans les travaux |
 
 - **Urgences** (fuite, tempête) : dès que possible, le jour même ou le lendemain. Jonas travaille surtout seul : ne pas en faire une garantie.
+- **Réemploi** : une charpente ancienne se répare souvent pièce par pièce. Reposer les anciennes tuiles est très contraignant, donc rare : ne pas l'annoncer.
 - **Bois** : en majorité de scieurs locaux, essences françaises. Bois exotique sur demande pour les terrasses.
 
 ### La zone
 
 - 30 à 40 minutes autour de Crest.
-- Communes visées : Crest, Livron, Valence et les communes entre elles.
+- Communes visées : Crest, Livron, Valence et les communes entre elles. Aouste-sur-Sye, Allex et Grâne sont aussi citées sur le site.
 
 ### Le parcours et les garanties
 
 - BTS SCBH (systèmes constructifs bois et habitat), CAP de menuiserie, CAP et BP de charpente de marine.
 - Charpentier depuis 2017. Première entreprise « Canopée » ouverte en 2021 près de Grenoble, aujourd'hui fermée : on peut en parler.
-- Assurance décennale via Solly Azar : charpente, couverture, zinguerie, agencement intérieur, menuiserie extérieure, terrasse, bardage et ossature bois.
+- Assurance décennale via Solly Azar : charpente, couverture, zinguerie, agencement intérieur, menuiserie extérieure, terrasse, bardage et ossature bois. Le devis indique l'assureur et le numéro de contrat. À vérifier par Jonas : la loi demande aussi de joindre l'attestation aux devis et aux factures (article L243-2 du Code des assurances).
 - Pas de label (RGE, Qualibat) pour le moment.
 - Travaille surtout seul, avec d'autres artisans ponctuellement.
 
@@ -67,34 +68,34 @@ Une première entreprise individuelle « Canopée », aussi en charpente, a ét�
 3. Préfabrication si nécessaire.
 4. Assemblage et montage sur le chantier.
 
-Début des travaux possible sous 1 mois si le client est pressé. Appels du lundi au samedi, de 8 h à 18 h. Les demandes de devis se font par téléphone et email, sans formulaire. Pas de tarifs publiés pour l'instant.
+La date de début dépend du planning et se donne avec le devis (sous 1 mois si possible quand le client est pressé, à ne pas annoncer sur le site). Appels du lundi au samedi, de 8 h à 18 h. Les demandes de devis se font par téléphone et email, sans formulaire. Pas de tarifs publiés pour l'instant.
 
 ## 2. Contenus proposés
 
 ### Questions fréquentes
 
-Propositions à relire par Jonas avant publication. Les passages marqués (à valider) reposent sur l'usage du métier, pas sur ses réponses.
+Réponses relues et corrigées par Jonas le 28 décembre 2026. Ce sont celles du site.
 
 **Combien coûtent les travaux ?**
-Chaque toiture est différente : je me déplace gratuitement, puis je vous envoie un devis détaillé, gratuit lui aussi, sous 2 semaines. Le prix dépend surtout de la surface, de l'accès et de la pente du toit, de l'état de la charpente et des matériaux choisis. (critères à valider)
+Chaque toiture est différente : je me déplace gratuitement, puis je vous envoie un devis détaillé, gratuit lui aussi. Le prix dépend surtout de la surface, de l'accès et de la pente du toit, de l'état de la charpente et des matériaux choisis.
 
 **Combien de temps durent les travaux ?**
-Une réparation localisée prend souvent une journée ou moins ; une réfection complète de toiture, plusieurs jours à quelques semaines selon la surface, l'état de la charpente et la météo. La durée prévue est indiquée avec le devis. (durées à valider)
+Une réparation localisée prend souvent une journée ou moins ; une réfection complète de toiture, plusieurs jours à quelques semaines selon la surface, l'état de la charpente et la météo.
 
 **Sous quel délai pouvez-vous commencer ?**
-Si votre projet est pressé, je peux en général commencer sous 1 mois. En cas de fuite ou de dégâts après une tempête, j'interviens dès que possible, souvent le jour même ou le lendemain.
+Cela dépend de mon planning : je vous donne une date avec le devis. En cas de fuite ou de dégâts après une tempête, j'interviens dès que possible, souvent le jour même ou le lendemain.
 
 **Faut-il refaire toute la toiture ou seulement une partie ?**
-Pas forcément toute. Si les dégâts sont localisés et que le reste est sain, une réparation suffit. Une réfection complète se justifie quand les tuiles sont poreuses ou cassées un peu partout, que les fuites se répètent ou que la charpente est abîmée. Je vérifie l'état de l'ensemble lors de la visite et je vous explique ce qui est nécessaire. (critères à valider)
+Pas forcément toute. Si les dégâts sont localisés et que le reste est sain, une réparation suffit. Une réfection complète se justifie quand les tuiles sont poreuses ou cassées un peu partout, que les fuites se répètent ou que la charpente est abîmée. Je vérifie l'état de l'ensemble lors de la visite et je vous explique ce qui est nécessaire.
 
 **Peut-on garder une partie de l'existant ?**
-Souvent, oui. Les tuiles en bon état peuvent être triées et reposées, et une charpente ancienne peut être renforcée ou réparée pièce par pièce au lieu d'être remplacée. (à valider)
+Souvent, oui. Une charpente ancienne peut être renforcée ou réparée pièce par pièce au lieu d'être remplacée.
 
 **Dans quelles communes intervenez-vous ?**
-Je suis basé à Crest et j'interviens à 30 à 40 minutes autour, notamment à Livron, à Valence et dans les communes entre les deux.
+Je suis basé à Crest et j'interviens à 30 à 40 minutes autour, notamment à Aouste-sur-Sye, Allex, Grâne, Livron-sur-Drôme, Valence et dans les communes voisines.
 
 **Êtes-vous assuré ?**
-Oui, mes travaux sont couverts par une assurance décennale. L'attestation est jointe au devis. (envoi avec le devis à valider)
+Oui, mes travaux sont couverts par une assurance décennale. Le nom de l'assureur et le numéro de contrat figurent sur le devis.
 
 ### Fiche Google
 

@@ -24,7 +24,7 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 - [ ] **Mettre en ligne** le nouvel accueil et la page de mentions légales, après ta relecture.
 - [x] **Tes réponses sur ton activité.** Elles sont résumées dans `ACTIVITE.md`.
 - [x] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours, le déroulé d'un projet et les questions fréquentes. Prêt, pas encore en ligne.
-- [ ] **Relire les questions fréquentes** proposées dans `ACTIVITE.md` (partie 2), surtout les passages « à valider ».
+- [x] **Relire les questions fréquentes** proposées dans `ACTIVITE.md` (partie 2). Relues et corrigées le 28 décembre 2026.
 - [ ] **Mettre à jour ta fiche Google** avec les informations préparées dans `ACTIVITE.md`.
 
 ## La suite, étape par étape
