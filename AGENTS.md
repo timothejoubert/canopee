@@ -2,19 +2,23 @@
 
 Site vitrine de Canopée, l'entreprise de charpente, couverture et zinguerie de
 Jonas Jean à Crest (Drôme). Site statique de deux pages, `index.html` et
-`mentions-legales.html` : HTML et CSS servis par Vite, sans framework ni CMS. Projet personnel de Timothé pour un proche.
+`mentions-legales.html` : HTML et CSS servis par Vite, sans framework ni CMS.
+Projet personnel de Timothé pour un proche.
 
 - Écrire du code : lire `../home/docs/front-conventions.md`. Cible Baseline :
   *Widely available*.
-- Changer un texte, ajouter une section ou choisir la prochaine tâche : lire
-  `ROADMAP.md`. Beaucoup de choix éditoriaux y attendent une réponse de Jonas :
-  poser la question plutôt qu'inventer un fait sur l'entreprise. Cocher l'item
-  dans le commit qui le termine.
+- Choisir la prochaine tâche : lire
+  `ROADMAP.md`. Cocher l'item dans le commit qui le termine.
+- Rédiger ou modifier un contenu, travailler le SEO ou le GEO : lire
+  `ACTIVITE.md`, la source des faits sur l'entreprise, avec les réponses de
+  Jonas et les règles de rédaction. Une réponse vide reste une question à poser :
+  ne pas inventer un fait sur l'entreprise.
 - `CONTENU.md` est l'archive du Google Sites d'origine, pour retrouver un texte
   initial. Les textes à jour sont dans `index.html`.
 
-`ROADMAP.md` est lu par Jonas : l'écrire en français courant, sans jargon, et
-le tutoyer. Sur le site, l'entreprise parle à la première personne et vouvoie.
+`ROADMAP.md` et `ACTIVITE.md` sont lus par Jonas : les écrire en français
+courant, sans jargon, et le tutoyer. Sur le site, l'entreprise parle à la
+première personne et vouvoie.
 
 ## Branche et déploiement
 
