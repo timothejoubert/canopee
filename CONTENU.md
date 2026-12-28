@@ -3,6 +3,8 @@
 Source : https://sites.google.com/d/1MFL0dbsCbAB2Afg53ZrcUcFesAlzmmdT/p/1F1ZObUEjYl-Tb3_o-Ps-G1sFBD2FhdHl/edit (site non publié, une seule page).
 Extrait le 2026-10-11.
 
+Archive : ce fichier garde le contenu d'origine et n'est plus mis à jour. Les textes actuels sont dans `index.html`, les évolutions prévues dans `ROADMAP.md`.
+
 ## Meta
 
 - Titre : Canopée • Entreprise structures bois
@@ -54,7 +56,7 @@ Image : carte de la Drôme en vert, point « CREST ».
 > **MAIL :** contact@canopee-bois.fr
 > Basé à Crest, je me déplace en Drôme (ou plus) suivant vos projets, n'hésitez pas à me contacter pour en discuter !
 
-⚠️ Le lien mailto du Google Sites pointe vers `canopee.structuresbois@gmail.com`, pas vers `contact@canopee-bois.fr` affiché. À confirmer.
+⚠️ Le lien mailto du Google Sites pointe vers `canopee.structuresbois@gmail.com`, pas vers `contact@canopee-bois.fr` affiché. Le nouveau site utilise `contact@canopee-bois.fr` partout ; à confirmer avec Jonas (voir `ROADMAP.md`).
 
 ## Footer
 

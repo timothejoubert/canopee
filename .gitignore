@@ -1,7 +1,7 @@
 # Dependencies
 node_modules/
 
-# Build output (deployed to OVH, not versioned)
+# Build output (built and deployed by Netlify, not versioned)
 dist/
 dist-ssr/
 
