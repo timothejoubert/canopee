@@ -332,6 +332,26 @@ dd {
     text-decoration-color: currentColor;
 }
 
+/* Legal notice */
+.legal {
+    max-width: calc(var(--measure) + 2 * var(--gutter));
+    margin: 0 auto;
+    padding: var(--space-2xl) var(--gutter);
+}
+
+.legal__section {
+    display: grid;
+    gap: var(--space-xs);
+    margin-top: var(--space-xl);
+}
+
+.legal__heading {
+    font-size: var(--text-xl);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-ink);
+}
+
 /* Footer */
 .site-footer {
     padding: var(--space-xl) var(--gutter);

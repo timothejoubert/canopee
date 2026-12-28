@@ -1,6 +1,6 @@
 # Canopée — feuille de route du site
 
-Mise à jour : 11 octobre 2026
+Mise à jour : 28 décembre 2026
 
 ## Où en est le site
 
@@ -20,7 +20,9 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 
 ## À faire en priorité
 
-- [ ] **Mentions légales.** Elles sont obligatoires pour un professionnel. Il manque pour les rédiger : le SIRET, l'adresse professionnelle et le statut (entreprise individuelle).
+- [ ] **Mentions légales.** La page est prête, avec les informations du registre officiel. Avant de la mettre en ligne, relis-la : SARL au capital de 1 000 €, siège au 3 impasse Chabrière, SIRET, TVA. Dis-nous aussi si tu es d'accord pour que cette adresse soit affichée (elle est obligatoire).
+- [ ] **Médiateur de la consommation.** Obligatoire si tu travailles pour des particuliers : ses coordonnées doivent figurer sur le site. Lequel as-tu choisi ?
+- [ ] **Adresse email.** Le site affiche `contact@canopee-bois.fr`, alors que le lien de l'ancien Google Sites écrivait à `canopee.structuresbois@gmail.com`. Il faut vérifier que tu reçois bien les messages envoyés à la nouvelle adresse.
 
 ## Les questions pour Jonas
 
@@ -36,7 +38,9 @@ Ces choix orientent la suite du site. Il n'y a pas de mauvaise réponse, l'idée
 
 ## Ce qu'il nous faudrait de ta part
 
-- [ ] SIRET, adresse professionnelle, statut (pour les mentions légales)
+- [x] SIRET et numéro de TVA (trouvés au registre officiel, à relire de ton côté)
+- [ ] Un extrait Kbis, si tu en as un : il confirmera le capital et le numéro RCS (ville du greffe)
+- [ ] Le nom et les coordonnées de ton médiateur de la consommation
 - [ ] Attestation d'assurance décennale (à mentionner sur le site, ça rassure)
 - [ ] Ton parcours : formation, années d'expérience, ce qui t'a amené au métier
 - [ ] Ta zone d'intervention précise (communes, ou rayon autour de Crest)
@@ -50,7 +54,7 @@ Ces choix orientent la suite du site. Il n'y a pas de mauvaise réponse, l'idée
 ## La suite, étape par étape
 
 ### Étape 1 — Finaliser la mise en ligne
-- Mentions légales
+- Mentions légales : relecture, puis mise en ligne
 - Corriger les petites coquilles (« esthétique extérieure », « portes et fenêtres », « descentes d'eaux pluviales »)
 - Déclarer le site à Google (Search Console) pour qu'il soit bien référencé
 
