@@ -6,13 +6,13 @@ Mise à jour : 28 décembre 2026
 
 Le site est en ligne sur **https://canopee-bois.fr**.
 
-C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques améliorations déjà faites :
+Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est fait :
 
 - [x] Contenu, textes et images repris du Google Sites
 - [x] Logo et pictogrammes des savoir-faire redessinés au propre, aux couleurs exactes (vert et orange)
 - [x] Mise en page, espacements et typographie retravaillés pour une lecture plus confortable, sur ordinateur comme sur téléphone
 - [x] Téléphone et email cliquables (appel ou email en un clic depuis un téléphone)
-- [x] Site rapide : la page complète pèse environ 135 Ko, elle s'affiche quasi instantanément, même en 4G
+- [x] Site rapide : les images sont adaptées à la taille de l'écran
 - [x] Bases du référencement Google : titre et description de la page, fiche d'entreprise lisible par Google (activité, téléphone, email, Crest, Drôme), aperçu soigné quand le lien est partagé
 - [x] Accessibilité de base : contrastes, navigation au clavier, textes alternatifs sur les images
 - [x] Nom de domaine `canopee-bois.fr` relié au site, connexion sécurisée (HTTPS)
@@ -21,16 +21,16 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 ## À faire en priorité
 
 - [x] **Mentions légales.** La page est prête, et tu as validé l'adresse du siège et l'email `contact@canopee-bois.fr`.
-- [ ] **Mettre en ligne** le nouvel accueil et la page de mentions légales, après ta relecture.
+- [x] **Mettre en ligne** le nouvel accueil et la page de mentions légales.
+- [ ] **Remplacer la photo d'accueil** par une photo de chantier terminé, sans gravats ni échafaudage, avec l'accord du client.
 - [x] **Tes réponses sur ton activité.** Elles sont résumées dans `ACTIVITE.md`.
-- [x] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours, le déroulé d'un projet et les questions fréquentes. Prêt, pas encore en ligne.
+- [x] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours, le déroulé d'un projet et les questions fréquentes.
 - [x] **Relire les questions fréquentes** proposées dans `ACTIVITE.md` (partie 2). Relues et corrigées le 28 décembre 2026.
 - [ ] **Mettre à jour ta fiche Google** avec les informations préparées dans `ACTIVITE.md`.
 
 ## La suite, étape par étape
 
 ### Étape 1 — Finaliser la mise en ligne
-- Mise en ligne du nouvel accueil et des mentions légales
 - Déclarer le site à Google (Search Console) pour qu'il soit bien référencé
 
 ### Étape 2 — Enrichir le contenu
@@ -44,5 +44,4 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 - Demander un avis Google à la fin de chaque chantier
 
 ### Étape 4 — Aller plus loin sur le design
-- Faire évoluer la mise en page au-delà de la reproduction du Google Sites
 - Audit d'accessibilité complet (norme RGAA)

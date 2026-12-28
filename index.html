@@ -64,33 +64,39 @@
 <body>
     <a class="skip-link" href="#main">Aller au contenu</a>
 
-    <header class="site-header">
+    <header class="site-header site-header--overlay">
         <a class="site-header__brand" href="./">
-            <img class="site-header__logo" src="/src/assets/icons/logo.svg" alt="" width="32" height="45">
-            <span>Canopée • Charpente, couverture, zinguerie et aménagement bois</span>
+            <img class="site-header__logo" src="/src/assets/icons/logo-header.svg" alt="" width="31" height="44">
+            <span class="site-header__text">
+                <strong class="site-header__name">Canopée</strong>
+                <span class="site-header__trades">Charpente, couverture, zinguerie et aménagement bois</span>
+            </span>
         </a>
     </header>
 
     <main id="main">
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero__body">
-                <h1 id="hero-title" class="title">Rénovation de toiture et de charpente autour de Crest</h1>
+                <h1 id="hero-title" class="hero__title">Rénovation de toiture et de charpente autour de Crest</h1>
                 <p class="hero__text">Charpentier couvreur, j’interviens à Crest, Livron, Valence et dans les communes voisines. Visite et devis gratuits.</p>
                 <p class="hero__actions">
                     <a class="button" href="tel:+33611212504">Appeler le 06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>
                     <a class="button button--outline" href="mailto:contact@canopee-bois.fr">Demander un devis par email</a>
                 </p>
             </div>
-            <img class="hero__visual" src="/src/assets/images/hero-banner.webp" alt="" width="1283" height="790" fetchpriority="high">
+            <picture class="hero__visual">
+                <source media="(min-width: 900px)" srcset="/src/assets/images/hero-1200.webp 1200w, /src/assets/images/hero-2048.webp 2048w" sizes="1152px" width="2048" height="1536">
+                <img class="hero__image" src="/src/assets/images/hero-square-780.webp" srcset="/src/assets/images/hero-square-780.webp 780w, /src/assets/images/hero-square-1302.webp 1302w" sizes="100vw" alt="" width="1302" height="1302" fetchpriority="high">
+            </picture>
         </section>
 
         <section class="urgency" aria-labelledby="urgency-title">
             <h2 id="urgency-title" class="urgency__title">Une fuite, des dégâts après une tempête&nbsp;?</h2>
-            <p>J’interviens dès que possible, souvent le jour même ou le lendemain. Appelez-moi au <a href="tel:+33611212504">06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>, du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
+            <p class="urgency__text">J’interviens dès que possible, souvent le jour même ou le lendemain. Appelez-moi au <a href="tel:+33611212504">06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>, du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
         </section>
 
         <section class="services" aria-labelledby="services-title">
-            <h2 id="services-title" class="title services__title">Couverture, charpente et zinguerie</h2>
+            <h2 id="services-title" class="title services__title">Mes savoir-faire en toiture et en bois</h2>
             <ul class="services__list" role="list">
                 <li class="service">
                     <img class="service__icon" src="/src/assets/icons/couverture.svg" alt="" width="64" height="89">
@@ -125,11 +131,11 @@
 
         <section class="presentation" aria-labelledby="presentation-title">
             <div class="presentation__media">
-                <img src="/src/assets/images/presentation-840.webp" srcset="/src/assets/images/presentation-420.webp 420w, /src/assets/images/presentation-840.webp 840w, /src/assets/images/presentation-1260.webp 1260w" sizes="(min-width: 900px) 420px, calc(100vw - 2rem)" alt="Charpentier au travail sur une toiture" width="1536" height="2048" loading="lazy">
+                <img src="/src/assets/images/presentation-840.webp" srcset="/src/assets/images/presentation-420.webp 420w, /src/assets/images/presentation-840.webp 840w, /src/assets/images/presentation-1260.webp 1260w" sizes="(min-width: 1334px) 584px, (min-width: 900px) 45vw, 90vw" alt="Charpentier au travail sur une toiture" width="1536" height="2048" loading="lazy">
             </div>
             <div class="presentation__body">
                 <h2 id="presentation-title" class="title">Qui je suis</h2>
-                <p>Je m’appelle Jonas Jean et je suis charpentier depuis 2017.</p>
+                <p class="presentation__lead">Je m’appelle Jonas Jean et je suis charpentier depuis 2017.</p>
                 <p>Je suis titulaire d’un BTS Systèmes constructifs bois et habitat, d’un CAP de menuiserie, ainsi que d’un CAP et d’un brevet professionnel de charpente de marine. J’ai créé Canopée en 2021 près de Grenoble, avant de m’installer à Crest.</p>
                 <p>Chaque projet a ses envies et ses contraintes&nbsp;: je prends le temps d’en discuter avec vous et je m’y adapte. Du plan à la pose, vous gardez un seul interlocuteur. Je travaille le plus souvent seul, et d’autres artisans me rejoignent quand le chantier le demande.</p>
                 <p>Mon bois vient en majorité de scieurs locaux, dans des essences françaises.</p>
@@ -137,7 +143,7 @@
         </section>
 
         <section class="process" aria-labelledby="process-title">
-            <h2 id="process-title" class="title">Le déroulé de votre projet</h2>
+            <h2 id="process-title" class="title process__title">Le déroulé de votre projet</h2>
             <ol class="process__list" role="list">
                 <li class="process__step">
                     <h3 class="process__name">Rendez-vous</h3>
@@ -191,25 +197,28 @@
         </section>
 
         <section class="contact" id="contact" aria-labelledby="contact-title">
-            <div class="contact__media">
-                <img src="/src/assets/images/carte-drome-660.webp" srcset="/src/assets/images/carte-drome-330.webp 330w, /src/assets/images/carte-drome-660.webp 660w" sizes="330px" alt="Carte de la Drôme, Crest situé au centre-ouest du département" width="1621" height="2048" loading="lazy">
+            <h2 id="contact-title" class="title contact__title">Contacts</h2>
+            <div class="map" role="img" aria-label="Carte de la Drôme, Crest situé au centre-ouest du département">
+                <span class="map__city">Crest</span>
             </div>
-            <div class="contact__body">
-                <h2 id="contact-title" class="title">Contacts</h2>
+            <div class="contact__details">
                 <dl class="contact__list">
                     <div class="contact__item">
-                        <dt class="contact__label">Tel</dt>
+                        <dt class="visually-hidden">Téléphone</dt>
                         <dd><a class="contact__link" href="tel:+33611212504">06 11 21 25 04</a></dd>
                     </div>
                     <div class="contact__item">
-                        <dt class="contact__label">Mail</dt>
+                        <dt class="visually-hidden">Email</dt>
                         <dd><a class="contact__link" href="mailto:contact@canopee-bois.fr">contact@canopee-bois.fr</a></dd>
                     </div>
                 </dl>
-                <p class="contact__text">Basé à Crest, j’interviens à 30 à 40 minutes autour, notamment à Livron et à Valence. Vous pouvez m’appeler du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
+                <p>Basé à Crest, j’interviens à 30 à 40 minutes autour, notamment à Livron et à Valence. Vous pouvez m’appeler du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
             </div>
         </section>
     </main>
+
+    <!-- Shown by src/main.js on small screens -->
+    <a class="call-bar" href="tel:+33611212504" hidden>Appeler le 06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>
 
     <footer class="site-footer">
         <p>©2026 JEAN Jonas • Canopée</p>
