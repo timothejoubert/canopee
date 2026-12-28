@@ -21,26 +21,22 @@ C'est pour l'instant une reproduction fidèle du Google Sites, avec quelques am�
 ## À faire en priorité
 
 - [x] **Mentions légales.** La page est prête, et tu as validé l'adresse du siège et l'email `contact@canopee-bois.fr`.
-- [ ] **Mettre en ligne** la page de mentions légales.
+- [ ] **Mettre en ligne** le nouvel accueil et la page de mentions légales, après ta relecture.
 - [x] **Tes réponses sur ton activité.** Elles sont résumées dans `ACTIVITE.md`.
-- [ ] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours et le déroulé d'un projet.
+- [x] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours, le déroulé d'un projet et les questions fréquentes. Prêt, pas encore en ligne.
 - [ ] **Relire les questions fréquentes** proposées dans `ACTIVITE.md` (partie 2), surtout les passages « à valider ».
 - [ ] **Mettre à jour ta fiche Google** avec les informations préparées dans `ACTIVITE.md`.
 
 ## La suite, étape par étape
 
 ### Étape 1 — Finaliser la mise en ligne
-- Mise en ligne des mentions légales
-- Corriger les petites coquilles (« esthétique extérieure », « portes et fenêtres », « descentes d'eaux pluviales »)
+- Mise en ligne du nouvel accueil et des mentions légales
 - Déclarer le site à Google (Search Console) pour qu'il soit bien référencé
 
-### Étape 2 — Retravailler les textes ensemble
-Dépend de tes réponses dans `ACTIVITE.md`.
-- Un accueil qui dit clairement qui tu es, ce que tu fais et où, avec un bouton « Demander un devis »
-- Une présentation en deux temps : « Qui je suis » et « Ma façon de travailler » (rencontre, étude et plans, devis, fabrication, pose)
-- Des savoir-faire complets et homogènes
-- De nouvelles sections : réalisations en photos, zone d'intervention, questions fréquentes
-- Les éléments qui rassurent : assurance décennale, devis gratuit, avis clients
+### Étape 2 — Enrichir le contenu
+- Réalisations en photos, dès les prochains chantiers
+- Une page par métier principal
+- Avis clients
 
 ### Étape 3 — Être trouvé localement
 - Compléter la fiche Google Business Profile, avec photos et avis : c'est le levier le plus efficace pour un artisan

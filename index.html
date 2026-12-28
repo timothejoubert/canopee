@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Canopée • Charpente, couverture et zinguerie à Crest (Drôme)</title>
-    <meta name="description" content="Canopée, charpente, couverture, zinguerie et menuiserie à Crest, dans la vallée de la Drôme. Neuf et rénovation, de l'étude à la pose.">
+    <title>Charpentier couvreur à Crest (Drôme) • Canopée</title>
+    <meta name="description" content="Réparation et rénovation de toiture, charpente et zinguerie autour de Crest, Livron et Valence. Visite et devis gratuits, intervention rapide en cas de fuite.">
     <link rel="canonical" href="https://canopee-bois.fr/">
     <meta name="theme-color" content="#ffffff">
 
@@ -15,8 +15,8 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Canopée">
-    <meta property="og:title" content="Canopée • Charpente, couverture et zinguerie à Crest (Drôme)">
-    <meta property="og:description" content="Charpente, couverture, zinguerie et menuiserie à Crest, dans la vallée de la Drôme. Neuf et rénovation.">
+    <meta property="og:title" content="Charpentier couvreur à Crest (Drôme) • Canopée">
+    <meta property="og:description" content="Réparation et rénovation de toiture, charpente et zinguerie autour de Crest, Livron et Valence. Visite et devis gratuits.">
     <meta property="og:url" content="https://canopee-bois.fr/">
     <meta property="og:image" content="https://canopee-bois.fr/og-image.jpg">
     <meta property="og:image:width" content="1283">
@@ -28,7 +28,7 @@
         "@context": "https://schema.org",
         "@type": "RoofingContractor",
         "name": "Canopée",
-        "description": "Charpente, couverture, zinguerie et menuiserie, en neuf comme en rénovation.",
+        "description": "Réparation et rénovation de toiture, charpente, zinguerie et aménagement bois autour de Crest.",
         "url": "https://canopee-bois.fr/",
         "image": "https://canopee-bois.fr/og-image.jpg",
         "logo": "https://canopee-bois.fr/apple-touch-icon.png",
@@ -37,12 +37,24 @@
         "founder": { "@type": "Person", "name": "Jonas Jean" },
         "address": {
             "@type": "PostalAddress",
+            "streetAddress": "3 impasse Chabrière",
             "addressLocality": "Crest",
             "postalCode": "26400",
             "addressRegion": "Auvergne-Rhône-Alpes",
             "addressCountry": "FR"
         },
-        "areaServed": { "@type": "AdministrativeArea", "name": "Drôme" }
+        "vatID": "FR82132245911",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+        },
+        "areaServed": [
+            { "@type": "City", "name": "Crest" },
+            { "@type": "City", "name": "Livron-sur-Drôme" },
+            { "@type": "City", "name": "Valence" }
+        ]
     }
     </script>
 </head>
@@ -52,14 +64,60 @@
     <header class="site-header">
         <a class="site-header__brand" href="./">
             <img class="site-header__logo" src="/src/assets/icons/logo.svg" alt="" width="32" height="45">
-            <span>Canopée • Entreprise structures bois</span>
+            <span>Canopée • Charpente, couverture, zinguerie et aménagement bois</span>
         </a>
     </header>
 
     <main id="main">
-        <section class="hero">
-            <h1 class="visually-hidden">Canopée, entreprise structures bois à Crest</h1>
-            <img class="hero__visual" src="/src/assets/images/hero-banner.webp" alt="Bienvenue !" width="1283" height="790" fetchpriority="high">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__body">
+                <h1 id="hero-title" class="title">Réparation et rénovation de toiture autour de Crest</h1>
+                <p class="hero__text">Charpentier couvreur, je répare et rénove votre toit, de la charpente à la zinguerie, à Crest, Livron, Valence et dans les communes voisines. Visite et devis gratuits.</p>
+                <p class="hero__actions">
+                    <a class="button" href="tel:+33611212504">Appeler le 06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>
+                    <a class="button button--outline" href="mailto:contact@canopee-bois.fr">Demander un devis par email</a>
+                </p>
+            </div>
+            <img class="hero__visual" src="/src/assets/images/hero-banner.webp" alt="" width="1283" height="790" fetchpriority="high">
+        </section>
+
+        <section class="urgency" aria-labelledby="urgency-title">
+            <h2 id="urgency-title" class="urgency__title">Une fuite, des dégâts après une tempête&nbsp;?</h2>
+            <p>J’interviens dès que possible, souvent le jour même ou le lendemain. Appelez-moi au <a href="tel:+33611212504">06&nbsp;11&nbsp;21&nbsp;25&nbsp;04</a>, du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
+        </section>
+
+        <section class="services" aria-labelledby="services-title">
+            <h2 id="services-title" class="title services__title">Savoir-faire</h2>
+            <ul class="services__list">
+                <li class="service">
+                    <img class="service__icon" src="/src/assets/icons/couverture.svg" alt="" width="64" height="89">
+                    <h3 class="service__name">Couverture</h3>
+                    <p class="service__tagline">Ne tient pas chaud mais vous garde au sec</p>
+                    <p class="service__text">Réparation de fuites, remplacement de tuiles, réfection complète de toiture.</p>
+                    <p class="service__text">Fenêtres de toit, bardage.</p>
+                </li>
+                <li class="service">
+                    <img class="service__icon" src="/src/assets/icons/charpente.svg" alt="" width="64" height="89">
+                    <h3 class="service__name">Charpente</h3>
+                    <p class="service__tagline">Elle soutiendra votre projet</p>
+                    <p class="service__text">Réparation et renforcement de charpentes anciennes.</p>
+                    <p class="service__text">Charpente neuve et ossature bois.</p>
+                </li>
+                <li class="service">
+                    <img class="service__icon" src="/src/assets/icons/zinguerie.svg" alt="" width="64" height="89">
+                    <h3 class="service__name">Zinguerie</h3>
+                    <p class="service__tagline">Guide l’eau à bon port</p>
+                    <p class="service__text">Gouttières et descentes d’eaux pluviales.</p>
+                    <p class="service__text">Abergements de cheminée et habillages façonnés sur mesure.</p>
+                </li>
+                <li class="service">
+                    <img class="service__icon" src="/src/assets/icons/menuiserie.svg" alt="" width="64" height="89">
+                    <h3 class="service__name">Aménagement bois</h3>
+                    <p class="service__tagline">Porte vos envies d’aménagement</p>
+                    <p class="service__text">Terrasses, pergolas, carports et abris, pour les vélos par exemple.</p>
+                    <p class="service__text">Menuiserie et mobilier sur mesure.</p>
+                </li>
+            </ul>
         </section>
 
         <section class="presentation" aria-labelledby="presentation-title">
@@ -67,46 +125,66 @@
                 <img src="/src/assets/images/presentation-840.webp" srcset="/src/assets/images/presentation-420.webp 420w, /src/assets/images/presentation-840.webp 840w, /src/assets/images/presentation-1260.webp 1260w" sizes="(min-width: 900px) 420px, calc(100vw - 2rem)" alt="Charpentier au travail sur une toiture" width="1536" height="2048" loading="lazy">
             </div>
             <div class="presentation__body">
-                <h2 id="presentation-title" class="title">Présentation</h2>
-                <p>Basé à Crest, dans la vallée de la Drôme, je vous accompagne dans vos projets de charpente, de couverture et de zinguerie, en neuf comme en rénovation.</p>
-                <p>Mon approche repose avant tout sur l’écoute et la compréhension de vos besoins. Chaque projet est différent, avec ses envies, ses contraintes et ses particularités. Prendre le temps d’en discuter, de comprendre vos attentes et de réfléchir ensemble aux solutions possibles me semble essentiel pour proposer un travail adapté à votre projet.</p>
-                <p>La charpente traditionnelle, la couverture et la zinguerie constituent le cœur de mon activité. J’interviens également sur des projets de construction à ossature bois, de menuiserie et d’aménagement sur mesure.</p>
-                <p>Mon expérience du chantier, associée à mes compétences en étude et en conception, me permet de vous accompagner de la réflexion initiale à la fabrication et à la pose, en passant par la réalisation d’études, de plans ou de modélisations.</p>
+                <h2 id="presentation-title" class="title">Qui je suis</h2>
+                <p>Je m’appelle Jonas Jean et je suis charpentier depuis 2017.</p>
+                <p>Je suis titulaire d’un BTS Systèmes constructifs bois et habitat, d’un CAP de menuiserie, ainsi que d’un CAP et d’un brevet professionnel de charpente de marine. J’ai créé Canopée en 2021 près de Grenoble, avant de m’installer à Crest.</p>
+                <p>Chaque projet a ses envies et ses contraintes&nbsp;: je prends le temps d’en discuter avec vous et je m’y adapte. Du plan à la pose, vous gardez un seul interlocuteur. Je travaille le plus souvent seul, et d’autres artisans me rejoignent quand le chantier le demande.</p>
+                <p>Mon bois vient en majorité de scieurs locaux, dans des essences françaises.</p>
             </div>
         </section>
 
-        <section class="services" aria-labelledby="services-title">
-            <h2 id="services-title" class="title services__title">Savoir-faire</h2>
-            <ul class="services__list">
-                <li class="service">
-                    <img class="service__icon" src="/src/assets/icons/charpente.svg" alt="" width="64" height="89">
-                    <h3 class="service__name">Charpente</h3>
-                    <p class="service__tagline">Elle soutiendra votre projet</p>
-                    <p class="service__text">Travail traditionnel du bois et de ses dérivés.</p>
-                    <p class="service__text">Extension, Pergolas, Rénovation...</p>
+        <section class="process" aria-labelledby="process-title">
+            <h2 id="process-title" class="title">Comment ça se passe</h2>
+            <ol class="process__list">
+                <li class="process__step">
+                    <h3 class="process__name">Rendez-vous</h3>
+                    <p>Je viens voir le chantier et vous écouter. La visite est gratuite.</p>
                 </li>
-                <li class="service">
-                    <img class="service__icon" src="/src/assets/icons/couverture.svg" alt="" width="64" height="89">
-                    <h3 class="service__name">Couverture</h3>
-                    <p class="service__tagline">Ne tient pas chaud mais vous garde au sec</p>
-                    <p class="service__text">Recouvre la toiture et les façades, esthétique extérieur</p>
-                    <p class="service__text">Pose de tuiles, de bac acier, de bardage...</p>
+                <li class="process__step">
+                    <h3 class="process__name">Devis</h3>
+                    <p>Vous recevez un devis gratuit sous 2 semaines. Si le projet demande de la conception, nous l’ajustons ensemble.</p>
                 </li>
-                <li class="service">
-                    <img class="service__icon" src="/src/assets/icons/zinguerie.svg" alt="" width="64" height="89">
-                    <h3 class="service__name">Zinguerie</h3>
-                    <p class="service__tagline">Guide l'eau à bon port</p>
-                    <p class="service__text">Étanchéité des points sensibles, façonnage sur mesure.</p>
-                    <p class="service__text">Abergement de cheminées, descentes d'eaux, habillage...</p>
+                <li class="process__step">
+                    <h3 class="process__name">Préparation</h3>
+                    <p>Quand le projet s’y prête, je préfabrique les pièces avant de venir sur place.</p>
                 </li>
-                <li class="service">
-                    <img class="service__icon" src="/src/assets/icons/menuiserie.svg" alt="" width="64" height="89">
-                    <h3 class="service__name">Menuiserie</h3>
-                    <p class="service__tagline">Porte vos envies d'aménagement</p>
-                    <p class="service__text">Menuiserie intérieure, extérieure et mobilier.</p>
-                    <p class="service__text">Terrasse, Création sur mesure, Portes et fenêtre</p>
+                <li class="process__step">
+                    <h3 class="process__name">Chantier</h3>
+                    <p>J’assemble et je monte l’ouvrage chez vous.</p>
                 </li>
-            </ul>
+            </ol>
+        </section>
+
+        <section class="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="title faq__title">Questions fréquentes</h2>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Combien coûtent les travaux&nbsp;?</h3></summary>
+                <p class="faq__answer">Chaque toiture est différente&nbsp;: je me déplace gratuitement, puis je vous envoie un devis détaillé, gratuit lui aussi, sous 2 semaines. Le prix dépend surtout de la surface, de l’accès et de la pente du toit, de l’état de la charpente et des matériaux choisis.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Combien de temps durent les travaux&nbsp;?</h3></summary>
+                <p class="faq__answer">Une réparation localisée prend souvent une journée ou moins. Une réfection complète de toiture prend plusieurs jours à quelques semaines, selon la surface, l’état de la charpente et la météo. La durée prévue est indiquée avec le devis.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Sous quel délai pouvez-vous commencer&nbsp;?</h3></summary>
+                <p class="faq__answer">Si votre projet est pressé, je peux en général commencer sous 1 mois. En cas de fuite ou de dégâts après une tempête, j’interviens dès que possible, souvent le jour même ou le lendemain.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Faut-il refaire toute la toiture ou seulement une partie&nbsp;?</h3></summary>
+                <p class="faq__answer">Pas forcément toute. Si les dégâts sont localisés et que le reste est sain, une réparation suffit. Une réfection complète se justifie quand les tuiles sont poreuses ou cassées un peu partout, que les fuites se répètent ou que la charpente est abîmée. Je vérifie l’ensemble lors de la visite et je vous explique ce qui est nécessaire.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Peut-on garder une partie de l’existant&nbsp;?</h3></summary>
+                <p class="faq__answer">Souvent, oui. Les tuiles en bon état peuvent être triées et reposées, et une charpente ancienne peut être renforcée ou réparée pièce par pièce au lieu d’être remplacée.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Dans quelles communes intervenez-vous&nbsp;?</h3></summary>
+                <p class="faq__answer">Je suis basé à Crest et j’interviens à 30 à 40 minutes autour, notamment à Livron-sur-Drôme, à Valence et dans les communes entre les deux.</p>
+            </details>
+            <details class="faq__item">
+                <summary class="faq__question"><h3>Êtes-vous assuré&nbsp;?</h3></summary>
+                <p class="faq__answer">Oui, mes travaux sont couverts par une assurance décennale. L’attestation est jointe au devis.</p>
+            </details>
         </section>
 
         <section class="contact" id="contact" aria-labelledby="contact-title">
@@ -125,7 +203,7 @@
                         <dd><a class="contact__link" href="mailto:contact@canopee-bois.fr">contact@canopee-bois.fr</a></dd>
                     </div>
                 </dl>
-                <p class="contact__text">Basé à Crest, je me déplace en Drôme (ou plus) suivant vos projets, n'hésitez pas à me contacter pour en discuter !</p>
+                <p class="contact__text">Basé à Crest, j’interviens à 30 à 40 minutes autour, notamment à Livron et à Valence. Vous pouvez m’appeler du lundi au samedi, de 8&nbsp;h à 18&nbsp;h.</p>
             </div>
         </section>
     </main>
