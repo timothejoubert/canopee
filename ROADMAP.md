@@ -31,7 +31,7 @@ Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est 
 ## La suite, étape par étape
 
 ### Étape 1 — Finaliser la mise en ligne
-- Déclarer le site à Google (Search Console) pour qu'il soit bien référencé
+- [x] Déclarer le site à Google (Search Console) pour qu'il soit bien référencé. Fait le 28 décembre 2026, plan du site envoyé.
 
 ### Étape 2 — Enrichir le contenu
 - Réalisations en photos, dès les prochains chantiers
