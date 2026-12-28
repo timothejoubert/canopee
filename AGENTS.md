@@ -50,7 +50,8 @@ CSP dans le même commit.
   diplômes et toute la FAQ : le texte doit rester identique. L'en-tête et le pied de page sont copiés dans les
   deux pages. Les changer partout à la fois.
 - Une nouvelle page doit être ajoutée à `input` dans `vite.config.js`, sinon
-  elle marche en `pnpm dev` et manque au build.
+  elle marche en `pnpm dev` et manque au build. L'ajouter aussi à
+  `public/sitemap.xml`.
 - Toute collecte de données (cookie, mesure d'audience, formulaire) rend
   fausse la section « Données personnelles » de `mentions-legales.html` : la
   mettre à jour dans le même commit.
