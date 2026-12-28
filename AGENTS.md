@@ -46,7 +46,8 @@ CSP dans le même commit.
 - Coordonnées, métiers et zone sont répétés dans `index.html` (texte visible,
   liens `tel:` / `mailto:`, balises meta et Open Graph, JSON-LD) et dans
   `mentions-legales.html`. Horaires, zone et délais d'urgence le sont aussi
-  dans plusieurs sections de l'accueil. L'en-tête et le pied de page sont copiés dans les
+  dans plusieurs sections de l'accueil. Le JSON-LD recopie aussi les métiers, les
+  diplômes et toute la FAQ : le texte doit rester identique. L'en-tête et le pied de page sont copiés dans les
   deux pages. Les changer partout à la fois.
 - Une nouvelle page doit être ajoutée à `input` dans `vite.config.js`, sinon
   elle marche en `pnpm dev` et manque au build.

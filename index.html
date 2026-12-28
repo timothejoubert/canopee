@@ -19,44 +19,177 @@
     <meta property="og:description" content="Rénovation de toiture, charpente et zinguerie autour de Crest, Livron et Valence. Visite et devis gratuits.">
     <meta property="og:url" content="https://canopee-bois.fr/">
     <meta property="og:image" content="https://canopee-bois.fr/og-image.jpg">
-    <meta property="og:image:width" content="1283">
-    <meta property="og:image:height" content="790">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Canopée, rénovation de toiture et de charpente autour de Crest. Visite et devis gratuits.">
     <meta name="twitter:card" content="summary_large_image">
 
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "RoofingContractor",
-        "name": "Canopée",
-        "description": "Rénovation et réparation de toiture, charpente, zinguerie et aménagement bois autour de Crest.",
-        "url": "https://canopee-bois.fr/",
-        "image": "https://canopee-bois.fr/og-image.jpg",
-        "logo": "https://canopee-bois.fr/apple-touch-icon.png",
-        "telephone": "+33611212504",
-        "email": "contact@canopee-bois.fr",
-        "founder": { "@type": "Person", "name": "Jonas Jean" },
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "3 impasse Chabrière",
-            "addressLocality": "Crest",
-            "postalCode": "26400",
-            "addressRegion": "Auvergne-Rhône-Alpes",
-            "addressCountry": "FR"
-        },
-        "vatID": "FR82132245911",
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-        },
-        "areaServed": [
-            { "@type": "City", "name": "Crest" },
-            { "@type": "City", "name": "Aouste-sur-Sye" },
-            { "@type": "City", "name": "Allex" },
-            { "@type": "City", "name": "Grâne" },
-            { "@type": "City", "name": "Livron-sur-Drôme" },
-            { "@type": "City", "name": "Valence" }
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://canopee-bois.fr/#website",
+                "url": "https://canopee-bois.fr/",
+                "name": "Canopée",
+                "inLanguage": "fr-FR",
+                "publisher": { "@id": "https://canopee-bois.fr/#business" }
+            },
+            {
+                "@type": ["WebPage", "FAQPage"],
+                "@id": "https://canopee-bois.fr/#webpage",
+                "url": "https://canopee-bois.fr/",
+                "name": "Charpentier couvreur à Crest (Drôme) • Canopée",
+                "inLanguage": "fr-FR",
+                "isPartOf": { "@id": "https://canopee-bois.fr/#website" },
+                "about": { "@id": "https://canopee-bois.fr/#business" },
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Combien coûtent les travaux ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Chaque toiture est différente : je me déplace gratuitement, puis je vous envoie un devis détaillé, gratuit lui aussi. Le prix dépend surtout de la surface, de l’accès et de la pente du toit, de l’état de la charpente et des matériaux choisis."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Combien de temps durent les travaux ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Une réparation localisée prend souvent une journée ou moins. Une réfection complète de toiture prend plusieurs jours à quelques semaines, selon la surface, l’état de la charpente et la météo."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Sous quel délai pouvez-vous commencer ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Cela dépend de mon planning : je vous donne une date avec le devis. En cas de fuite ou de dégâts après une tempête, j’interviens dès que possible, souvent le jour même ou le lendemain."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Faut-il refaire toute la toiture ou seulement une partie ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Pas forcément toute. Si les dégâts sont localisés et que le reste est sain, une réparation suffit. Une réfection complète se justifie quand les tuiles sont poreuses ou cassées un peu partout, que les fuites se répètent ou que la charpente est abîmée. Je vérifie l’ensemble lors de la visite et je vous explique ce qui est nécessaire."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Peut-on garder une partie de l’existant ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Souvent, oui. Une charpente ancienne peut être renforcée ou réparée pièce par pièce au lieu d’être remplacée."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Dans quelles communes intervenez-vous ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Je suis basé à Crest et j’interviens à 30 à 40 minutes autour, notamment à Aouste-sur-Sye, Allex, Grâne, Livron-sur-Drôme, Valence et dans les communes voisines."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Êtes-vous assuré ?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Oui, mes travaux sont couverts par une assurance décennale. Le nom de l’assureur et le numéro de contrat figurent sur le devis."
+                        }
+                    }
+                ]
+            },
+            {
+                "@type": "RoofingContractor",
+                "@id": "https://canopee-bois.fr/#business",
+                "name": "Canopée",
+                "description": "Rénovation et réparation de toiture, charpente, zinguerie et aménagement bois autour de Crest.",
+                "url": "https://canopee-bois.fr/",
+                "image": "https://canopee-bois.fr/og-image.jpg",
+                "logo": "https://canopee-bois.fr/apple-touch-icon.png",
+                "telephone": "+33611212504",
+                "email": "contact@canopee-bois.fr",
+                "founder": { "@id": "https://canopee-bois.fr/#jonas" },
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "3 impasse Chabrière",
+                    "addressLocality": "Crest",
+                    "postalCode": "26400",
+                    "addressRegion": "Auvergne-Rhône-Alpes",
+                    "addressCountry": "FR"
+                },
+                "vatID": "FR82132245911",
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                    "opens": "08:00",
+                    "closes": "18:00"
+                },
+                "areaServed": [
+                    { "@type": "City", "name": "Crest" },
+                    { "@type": "City", "name": "Aouste-sur-Sye" },
+                    { "@type": "City", "name": "Allex" },
+                    { "@type": "City", "name": "Grâne" },
+                    { "@type": "City", "name": "Livron-sur-Drôme" },
+                    { "@type": "City", "name": "Valence" }
+                ],
+                "identifier": { "@type": "PropertyValue", "propertyID": "SIRET", "value": "13224591100012" },
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Mes savoir-faire en toiture et en bois",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Couverture",
+                                "description": "Réfection complète de toiture, remplacement de tuiles, réparation de fuites. Fenêtres de toit, bardage."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Charpente",
+                                "description": "Reprise et renforcement de charpentes anciennes. Charpente neuve et ossature bois."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Zinguerie",
+                                "description": "Gouttières et descentes d’eaux pluviales. Abergements de cheminée et habillages façonnés sur mesure."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Aménagement bois",
+                                "description": "Terrasses, pergolas, carports et abris, pour les vélos par exemple. Menuiserie et mobilier sur mesure."
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://canopee-bois.fr/#jonas",
+                "name": "Jonas Jean",
+                "jobTitle": "Charpentier couvreur",
+                "worksFor": { "@id": "https://canopee-bois.fr/#business" },
+                "hasCredential": [
+                    { "@type": "EducationalOccupationalCredential", "name": "BTS Systèmes constructifs bois et habitat" },
+                    { "@type": "EducationalOccupationalCredential", "name": "CAP de menuiserie" },
+                    { "@type": "EducationalOccupationalCredential", "name": "CAP de charpente de marine" },
+                    { "@type": "EducationalOccupationalCredential", "name": "Brevet professionnel de charpente de marine" }
+                ]
+            }
         ]
     }
     </script>
