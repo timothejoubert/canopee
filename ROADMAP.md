@@ -33,8 +33,17 @@ Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est 
 ### Étape 1 — Finaliser la mise en ligne
 - [x] Déclarer le site à Google (Search Console) pour qu'il soit bien référencé. Fait le 28 décembre 2026, plan du site envoyé.
 
-### Étape 2 — Enrichir le contenu
-- Réalisations en photos, dès les prochains chantiers
+### Étape 2 — Le prochain lot, quand tu auras des photos
+Tout se fera en une fois, dès que tu auras les photos d'environ 3 chantiers terminés.
+
+- **Réalisations** : pour chaque chantier, des photos avant et après, la commune, le type de travaux et une phrase. Demande l'accord du client avant de les publier.
+- **Une grande maison interactive** pour présenter tes métiers : elle reprend le logo, et chaque métier colore sa partie.
+- **Un design plus personnel** : tes accroches en plus grand (« Ne tient pas chaud mais vous garde au sec ») et ton portrait découpé dans la forme de la maison.
+- **Une page d'erreur** avec ton téléphone, pour les adresses qui n'existent pas.
+- **Textes à accorder** : le devis « sous 2 semaines » est encore dans le déroulé du projet mais plus dans les questions fréquentes (à toi de trancher), et les communes ajoutées dans les questions manquent dans la partie Contacts.
+- **Audit d'accessibilité complet** (norme RGAA)
+
+### Ensuite — Enrichir le contenu
 - Une page par métier principal, plus tard, quand il y aura assez de contenu (chantiers, photos)
 - Avis clients
 
@@ -42,6 +51,3 @@ Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est 
 - Compléter la fiche Google Business Profile, avec photos et avis : c'est le levier le plus efficace pour un artisan
 - Mention des communes desservies sur le site
 - Demander un avis Google à la fin de chaque chantier
-
-### Étape 4 — Aller plus loin sur le design
-- Audit d'accessibilité complet (norme RGAA)
