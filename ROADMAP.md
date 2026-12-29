@@ -22,11 +22,9 @@ Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est 
 
 - [x] **Mentions légales.** La page est prête, et tu as validé l'adresse du siège et l'email `contact@canopee-bois.fr`.
 - [x] **Mettre en ligne** le nouvel accueil et la page de mentions légales.
-- [ ] **Remplacer la photo d'accueil** par une photo de chantier terminé, sans gravats ni échafaudage, avec l'accord du client.
 - [x] **Tes réponses sur ton activité.** Elles sont résumées dans `ACTIVITE.md`.
 - [x] **Réécrire l'accueil** autour de la réparation et de la rénovation de toiture, avec ta zone, ton parcours, le déroulé d'un projet et les questions fréquentes.
 - [x] **Relire les questions fréquentes** proposées dans `ACTIVITE.md` (partie 2). Relues et corrigées le 28 décembre 2026.
-- [ ] **Mettre à jour ta fiche Google** avec les informations préparées dans `ACTIVITE.md`.
 
 ## La suite, étape par étape
 
@@ -37,6 +35,9 @@ Il a maintenant son propre design et des textes réécrits avec toi. Ce qui est 
 Tout se fera en une fois, dès que tu auras les photos d'environ 3 chantiers terminés.
 
 - **Réalisations** : pour chaque chantier, des photos avant et après, la commune, le type de travaux et une phrase. Demande l'accord du client avant de les publier.
+- **Photo d'accueil** : confirmer que la pergola est bien ton travail et que le client accepte qu'on la montre, puis la remplacer par un chantier terminé, sans gravats ni échafaudage.
+- **Ta fiche Google** : la mettre à jour avec les informations préparées dans `ACTIVITE.md`.
+- **Attestation décennale** : demander à ton assureur si elle doit être jointe à tes devis et à tes factures, puis ajuster la réponse du site si besoin.
 - **Une grande maison interactive** pour présenter tes métiers : elle reprend le logo, et chaque métier colore sa partie.
 - **Un design plus personnel** : tes accroches en plus grand (« Ne tient pas chaud mais vous garde au sec ») et ton portrait découpé dans la forme de la maison.
 - **Une page d'erreur** avec ton téléphone, pour les adresses qui n'existent pas.
